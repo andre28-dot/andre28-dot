@@ -15,7 +15,7 @@
 
 ¡Hola! Soy **Keisy Flores** (`andre28-dot`), estudiante en formación de **Ingeniería en Desarrollo de Software**. Estoy construyendo mi camino paso a paso en la programación, aprendiendo lógica, diseño web y desarrollo de aplicaciones prácticas mientras cuido cada detalle visual de lo que creo.
 
-* 💻 Aprendiendo y practicando con **HTML**, **CSS**, **Python** y programación estructurada.
+* 💻 Aprendiendo y practicando con **HTML**, **CSS**, **Python**, **TypeScript** y programación estructurada.
 * 🌸 Me encanta combinar buena lógica con presentaciones limpias, ordenadas y en tonos rosa.
 * 🎀 Paso a paso en el camino de la ingeniería en desarrollo de software.
 
@@ -24,7 +24,7 @@
 ### 🛠️ Tech Stack
 
 **Lenguajes y Desarrollo Web (en progreso):**  
-`HTML` `CSS` `Python`
+`HTML` `CSS` `Python` `TypeScript`
 
 **Herramientas y Entorno:**  
 `Git` `GitHub` `VS Code`
